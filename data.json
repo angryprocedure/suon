@@ -1,0 +1,402 @@
+{
+ "updated": "2026-12-27T08:15:49+09:00",
+ "basis": "12/27 08:15",
+ "avg": "12.23",
+ "gangwon": "10.13",
+ "gyeongbuk": "14.63",
+ "tide": "11물(죽는물때)",
+ "waves": [
+  {
+   "name": "낙산",
+   "height": 1.2
+  },
+  {
+   "name": "고래불",
+   "height": 1.4
+  }
+ ],
+ "sun": [
+  {
+   "area": "속초",
+   "rise": "07:41",
+   "set": "17:12"
+  },
+  {
+   "area": "울진",
+   "rise": "07:34",
+   "set": "17:12"
+  }
+ ],
+ "header": [
+  "12/27일 08:15분 평균수온: 12.23(℃)",
+  "강원 10.13(℃) / 경북 14.63(℃)",
+  "동해물때: 11물(죽는물때)",
+  "파고: 낙산(1.2m) 고래불(1.4m)",
+  "일출 07:41 일몰 17:12 (속초)",
+  "일출 07:34 일몰 17:12 (울진)"
+ ],
+ "stations": [
+  {
+   "src": "수",
+   "name": "고성 가진항",
+   "temps": [
+    8.9
+   ],
+   "depth": [
+    "5m",
+    "10m",
+    "28m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "↗↗",
+   "wind_speed": 2.0,
+   "air": "-7.2",
+   "rain": 0.0,
+   "time": "07:30",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "속초 동명항",
+   "temps": [
+    10.9
+   ],
+   "depth": null,
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 1.8,
+   "air": "-6.7",
+   "rain": 0.0,
+   "time": "08:03",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "속초해변",
+   "temps": [
+    8.55
+   ],
+   "depth": null,
+   "wave": "1.3",
+   "period": "7.80",
+   "wind_dir": "↘↓",
+   "wind_speed": 1.3,
+   "air": "-6.7",
+   "rain": 0.0,
+   "time": "08:05",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "낙산해변",
+   "temps": [
+    8.46
+   ],
+   "depth": null,
+   "wave": "1.2",
+   "period": "8.16",
+   "wind_dir": "↗↗",
+   "wind_speed": 9.8,
+   "air": "-6.7",
+   "rain": 0.0,
+   "time": "08:05",
+   "sky": "sun"
+  },
+  {
+   "src": "수",
+   "name": "양양 수산항",
+   "temps": [
+    9.1,
+    9.2,
+    9.2
+   ],
+   "depth": [
+    "5m",
+    "15m",
+    "25m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 5.9,
+   "air": "-7.9",
+   "rain": 0.0,
+   "time": "07:00",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "경포대",
+   "temps": [
+    9.93
+   ],
+   "depth": null,
+   "wave": "1.4",
+   "period": "7.83",
+   "wind_dir": "↗↑",
+   "wind_speed": 4.3,
+   "air": "-8.0",
+   "rain": 0.0,
+   "time": "05:55",
+   "sky": "sun"
+  },
+  {
+   "src": "수",
+   "name": "강릉 송정",
+   "temps": [
+    10.1,
+    9.6,
+    9.6
+   ],
+   "depth": [
+    "5m",
+    "20m",
+    "30m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 4.2,
+   "air": "-8.0",
+   "rain": 0.0,
+   "time": "08:00",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "망상해변",
+   "temps": [
+    13.03
+   ],
+   "depth": null,
+   "wave": "1.4",
+   "period": "7.90",
+   "wind_dir": "→→",
+   "wind_speed": 3.9,
+   "air": "-8.0",
+   "rain": 0.0,
+   "time": "08:05",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "묵호항",
+   "temps": [
+    10.8
+   ],
+   "depth": null,
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 3.7,
+   "air": "-5.9",
+   "rain": 0.0,
+   "time": "08:04",
+   "sky": "sun"
+  },
+  {
+   "src": "수",
+   "name": "삼척 장호항",
+   "temps": [
+    12.9,
+    12.9,
+    12.9
+   ],
+   "depth": [
+    "5m",
+    "15m",
+    "25m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "↗↗",
+   "wind_speed": 2.1,
+   "air": "-5.1",
+   "rain": 0.0,
+   "time": "08:00",
+   "sky": "sun"
+  },
+  {
+   "src": "경",
+   "name": "울진 죽변",
+   "temps": [
+    14.56,
+    14.0,
+    14.43
+   ],
+   "depth": [
+    "표층",
+    "5m",
+    "10m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 1.8,
+   "air": "-6.2",
+   "rain": 0.0,
+   "time": "08:04",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "울진 후포항",
+   "temps": [
+    12.7
+   ],
+   "depth": null,
+   "wave": "",
+   "period": "",
+   "wind_dir": "↙↙",
+   "wind_speed": 2.1,
+   "air": "-6.2",
+   "rain": 0.0,
+   "time": "08:04",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "고래불",
+   "temps": [
+    15.1
+   ],
+   "depth": null,
+   "wave": "1.4",
+   "period": "8.66",
+   "wind_dir": "↗→",
+   "wind_speed": 5.0,
+   "air": "-7.4",
+   "rain": 0.0,
+   "time": "08:05",
+   "sky": "sun"
+  },
+  {
+   "src": "수",
+   "name": "영덕 덕천",
+   "temps": [
+    14.7,
+    14.7,
+    14.3
+   ],
+   "depth": [
+    "5m",
+    "20m",
+    "30m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "↑↑",
+   "wind_speed": 2.5,
+   "air": "-7.4",
+   "rain": 0.0,
+   "time": "08:00",
+   "sky": "sun"
+  },
+  {
+   "src": "경",
+   "name": "영덕 구계",
+   "temps": [
+    14.44,
+    14.56,
+    14.82
+   ],
+   "depth": [
+    "표층",
+    "5m",
+    "10m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 3.6,
+   "air": "-7.5",
+   "rain": 0.0,
+   "time": "08:00",
+   "sky": "sun"
+  },
+  {
+   "src": "경",
+   "name": "포항 청하",
+   "temps": [
+    15.31,
+    15.32,
+    15.19
+   ],
+   "depth": [
+    "표층",
+    "5m",
+    "10m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 2.5,
+   "air": "-6.3",
+   "rain": 0.0,
+   "time": "08:00",
+   "sky": "sun"
+  },
+  {
+   "src": "경",
+   "name": "포항 강사",
+   "temps": [
+    12.25,
+    12.37,
+    12.37
+   ],
+   "depth": [
+    "표층",
+    "5m",
+    "10m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 6.5,
+   "air": "-5.6",
+   "rain": 0.0,
+   "time": "07:51",
+   "sky": "sun"
+  },
+  {
+   "src": "경",
+   "name": "경주 감포",
+   "temps": [
+    15.99,
+    16.11,
+    16.0
+   ],
+   "depth": [
+    "표층",
+    "5m",
+    "10m"
+   ],
+   "wave": "",
+   "period": "",
+   "wind_dir": "→→",
+   "wind_speed": 9.5,
+   "air": "-6.3",
+   "rain": 0.0,
+   "time": "08:10",
+   "sky": "sun"
+  },
+  {
+   "src": "해",
+   "name": "울산항",
+   "temps": [
+    14.5
+   ],
+   "depth": null,
+   "wave": "",
+   "period": "",
+   "wind_dir": "↘↘",
+   "wind_speed": 5.4,
+   "air": "-2.7",
+   "rain": 0.0,
+   "time": "08:04",
+   "sky": "sun"
+  }
+ ]
+}
